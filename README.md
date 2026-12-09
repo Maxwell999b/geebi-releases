@@ -37,6 +37,20 @@ This repository only hosts **downloads of the Geebi apps**. The Geebi source cod
 ### Why does Android warn me?
 Android shows this notice for **every app installed outside Google Play**. It is not a sign that the file is harmful. The app is signed with Geebi's own key, and you can check the file yourself (see *Verify the download*).
 
+## Permissions the app asks for
+
+Android asks the first time a feature needs one. Allow it once and Android remembers your answer; you can change it any
+time in **Settings → Apps → Geebi → Permissions**.
+
+| Permission | Used for |
+|---|---|
+| **Camera** | Scanning product QR codes at the till, and the optional photo at staff clock-in. |
+| **Microphone** | Voice commands on the sale screen. |
+| **Location** | Staff clock-in at the branch, and the driver's delivery map. |
+| **Notifications** | New orders, kitchen and table alerts, and update notices. |
+
+Every one is optional: if you say no, only that feature is unavailable, and the app tells you how to turn it on.
+
 ## Updating
 
 - The app shows the latest screens and features automatically whenever you open it. You do **not** need to reinstall for normal updates.
@@ -83,6 +97,18 @@ AC:E6:78:9C:83:8A:24:EB:29:BE:7F:44:14:59:F2:75:3F:68:97:B7:3E:16:5B:EF:6D:6E:F3
 4. افتح **جيبي** وسجّل الدخول بحسابك.
 
 **لماذا يحذّرني أندرويد؟** هذه الرسالة تظهر مع أي تطبيق يُثبَّت من خارج متجر Google Play، وليست دليلاً على أن الملف ضار. التطبيق موقّع بمفتاح جيبي الخاص ويمكنك التحقق من الملف بنفسك.
+
+### الأذونات التي يطلبها التطبيق
+يطلب أندرويد الإذن عند أول استخدام للميزة. وافق مرة واحدة ويتذكر أندرويد اختيارك، ويمكنك تغييره في أي وقت من **الإعدادات ← التطبيقات ← Geebi ← الأذونات**.
+
+| الإذن | الاستخدام |
+|---|---|
+| **الكاميرا** | مسح كود المنتجات عند الكاشير، والصورة الاختيارية عند تسجيل حضور الموظف. |
+| **الميكروفون** | الأوامر الصوتية في شاشة البيع. |
+| **الموقع** | تسجيل حضور الموظف في الفرع، وخريطة التوصيل للسائق. |
+| **الإشعارات** | الطلبات الجديدة وتنبيهات المطبخ والطاولات وإشعارات التحديث. |
+
+كلها اختيارية: لو رفضت يتوقف فقط ما يحتاج هذا الإذن، ويخبرك التطبيق كيف تفعّله.
 
 ### التحديث
 - التطبيق يعرض أحدث الشاشات والمزايا تلقائياً عند فتحه، ولا تحتاج لإعادة التثبيت في التحديثات العادية.
